@@ -1,0 +1,15 @@
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+*.d
+.*.cmd
+.tmp_versions/
+.cache.mk
+/test
+.vscode/
+.idea/
+*.swp
+.DS_Store
