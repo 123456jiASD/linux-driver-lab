@@ -16,6 +16,7 @@
 | 06-chrdev-waitqueue | 读阻塞、写唤醒 | wait_event_interruptible |
 | 07-chrdev-poll | 支持 select/poll/epoll | poll_wait / EPOLLIN |
 | 08-kthread-workqueue | 内核线程定时产生数据 | kthread / workqueue / module_param |
+| 09-hrtimer-tasklet | hrtimer 触发 + tasklet/workqueue 下半部 | hrtimer / tasklet / in_interrupt |
 
 
 
